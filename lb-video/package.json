@@ -1,0 +1,16 @@
+{
+  "name": "load-balancer-explainer",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "remotion studio src/index.jsx",
+    "build": "remotion render src/index.jsx LoadBalancer out/load-balancer.mp4 --codec=h264 --crf=16",
+    "stills": "remotion still src/index.jsx LoadBalancer out/s1.png --frame=70 && remotion still src/index.jsx LoadBalancer out/s2.png --frame=235 && remotion still src/index.jsx LoadBalancer out/s3.png --frame=350 && remotion still src/index.jsx LoadBalancer out/s4.png --frame=520 && remotion still src/index.jsx LoadBalancer out/s5.png --frame=700"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.250",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "remotion": "^4.0.250"
+  }
+}
